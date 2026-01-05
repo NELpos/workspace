@@ -9,7 +9,10 @@
     "lint": "next lint",
     "db:create": "tsx scripts/create-tables.ts",
     "db:seed": "tsx scripts/generate-dummy-data.ts",
-    "db:setup": "pnpm db:create && pnpm db:seed"
+    "db:setup": "pnpm db:create && pnpm db:seed",
+    "db:create:tickets": "tsx scripts/create-ticket-tables.ts",
+    "db:seed:tickets": "tsx scripts/generate-ticket-data.ts",
+    "db:setup:tickets": "pnpm db:create:tickets && pnpm db:seed:tickets"
   },
   "dependencies": {
     "@clickhouse/client": "^1.7.0",
